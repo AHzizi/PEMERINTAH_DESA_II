@@ -1,0 +1,177 @@
+[
+  {
+    "id": 101,
+    "question": "Pengembangan kehidupan sosial budaya masyarakat Desa merupakan bagian dari kewenangan Kepala Desa untuk...",
+    "options": ["Membina masyarakat Desa", "Memberdayakan lembaga adat Desa", "Mengembangkan potensi masyarakat Desa", "Melestarikan nilai budaya lokal"],
+    "correctAnswer": 0,
+    "explanation": "Pengembangan kehidupan sosial budaya termasuk dalam kewenangan Kepala Desa untuk membina masyarakat Desa."
+  },
+  {
+    "id": 102,
+    "question": "Kepala Desa wajib mengembangkan potensi sumber daya alam dengan memperhatikan...",
+    "options": ["Keberlanjutan lingkungan hidup", "Keuntungan ekonomi Desa", "Dukungan dari pemerintah pusat", "Pendapatan asli Desa"],
+    "correctAnswer": 0,
+    "explanation": "Pengembangan sumber daya alam harus dilakukan dengan memperhatikan aspek keberlanjutan lingkungan hidup."
+  },
+  {
+    "id": 103,
+    "question": "Peningkatan perekonomian masyarakat Desa harus diarahkan untuk mencapai...",
+    "options": ["Ketahanan pangan", "Skala produktif yang berkelanjutan", "Pembangunan infrastruktur", "Pemenuhan kebutuhan dasar"],
+    "correctAnswer": 1,
+    "explanation": "Peningkatan perekonomian Desa harus diarahkan pada pencapaian skala produktif yang berkelanjutan."
+  },
+  {
+    "id": 104,
+    "question": "Kepala Desa harus menaati dan menegakkan peraturan perundang-undangan, yang menunjukkan tanggung jawabnya terhadap...",
+    "options": ["Demokrasi lokal", "Kepastian hukum", "Efisiensi pemerintahan", "Kearifan lokal"],
+    "correctAnswer": 1,
+    "explanation": "Kewajiban menaati dan menegakkan peraturan perundang-undangan menunjukkan tanggung jawab terhadap prinsip kepastian hukum."
+  },
+  {
+    "id": 105,
+    "question": "Kewajiban memberikan informasi kepada masyarakat Desa bertujuan untuk mendukung prinsip...",
+    "options": ["Keterbukaan", "Partisipasi", "Profesionalitas", "Akuntabilitas"],
+    "correctAnswer": 0,
+    "explanation": "Memberikan informasi kepada masyarakat Desa adalah bentuk pelaksanaan prinsip keterbukaan (transparansi) dalam pemerintahan Desa."
+  },
+  {
+    "id": 106,
+    "question": "Berdasarkan Pasal 27 UU No. 6 Tahun 2014, kepada siapa Kepala Desa wajib menyampaikan laporan penyelenggaraan pemerintahan desa setiap akhir tahun anggaran?",
+    "options": ["Badan Permusyawaratan Desa", "Bupati/Walikota", "Camat", "Masyarakat Desa"],
+    "correctAnswer": 1,
+    "explanation": "Laporan penyelenggaraan pemerintahan desa setiap akhir tahun anggaran wajib disampaikan kepada Bupati/Walikota."
+  },
+  {
+    "id": 107,
+    "question": "Berdasarkan UU No. 3 Tahun 2024, Kepala Desa wajib menyampaikan laporan pertanggungjawaban penyelenggaraan pemerintahan desa pada akhir masa jabatan melalui forum apa?",
+    "options": ["Forum Musyawarah Desa", "Forum Kecamatan", "Rapat Desa", "Sidang Daerah"],
+    "correctAnswer": 0,
+    "explanation": "Laporan pertanggungjawaban pada akhir masa jabatan disampaikan melalui Forum Musyawarah Desa."
+  },
+  {
+    "id": 108,
+    "question": "Apa sanksi administratif pertama yang dapat dikenakan kepada Kepala Desa yang tidak melaksanakan kewajibannya menurut Pasal 28 ayat (1)?",
+    "options": ["Pemberhentian sementara", "Teguran lisan", "Teguran tertulis", "Pemecatan langsung"],
+    "correctAnswer": 1,
+    "explanation": "Sanksi administratif pertama yang dikenakan adalah teguran lisan."
+  },
+  {
+    "id": 109,
+    "question": "Kepala Desa dilarang melakukan tindakan berikut, kecuali:",
+    "options": ["Merugikan kepentingan umum", "Menyalahgunakan wewenang", "Menjadi pengayom masyarakat", "Melakukan kolusi"],
+    "correctAnswer": 2,
+    "explanation": "Menjadi pengayom masyarakat adalah kewajiban Kepala Desa, bukan larangan."
+  },
+  {
+    "id": 110,
+    "question": "Berdasarkan Pasal 29, Kepala Desa dilarang meninggalkan tugas tanpa alasan yang jelas selama:",
+    "options": ["20 hari kerja berturut-turut", "30 hari kerja berturut-turut", "45 hari kerja berturut-turut", "60 hari kerja berturut-turut"],
+    "correctAnswer": 1,
+    "explanation": "Kepala Desa dilarang meninggalkan tugas tanpa alasan yang jelas selama 30 hari kerja berturut-turut."
+  },
+  {
+    "id": 111,
+    "question": "Dalam hal Kepala Desa menerima uang dari pihak lain yang dapat memengaruhi keputusan, tindakan ini dikategorikan sebagai:",
+    "options": ["Kolusi", "Korupsi", "Nepotisme", "Diskriminasi"],
+    "correctAnswer": 1,
+    "explanation": "Menerima uang yang dapat memengaruhi keputusan (gratifikasi/suap) dikategorikan sebagai korupsi."
+  },
+  {
+    "id": 112,
+    "question": "Siapa yang berhak memberikan teguran lisan atau tertulis kepada Kepala Desa yang melanggar larangan dalam Pasal 29?",
+    "options": ["Camat", "Badan Permusyawaratan Desa", "Bupati/Walikota", "Pemerintah Pusat"],
+    "correctAnswer": 2,
+    "explanation": "Bupati/Walikota berhak memberikan teguran lisan atau tertulis."
+  },
+  {
+    "id": 113,
+    "question": "Dalam Pasal 27 UU No. 3 Tahun 2024, Kepala Desa diwajibkan memberikan laporan pertanggungjawaban penyelenggaraan pemerintahan desa kepada:",
+    "options": ["Badan Permusyawaratan Desa setiap akhir tahun anggaran", "Camat setiap akhir bulan", "Masyarakat Desa setiap semester", "Kementerian Desa"],
+    "correctAnswer": 0,
+    "explanation": "Laporan pertanggungjawaban disampaikan kepada Badan Permusyawaratan Desa (BPD) setiap akhir tahun anggaran."
+  },
+  {
+    "id": 114,
+    "question": "Pasal 29 melarang Kepala Desa membuat keputusan yang menguntungkan:",
+    "options": ["Warga desa secara umum", "Anggota keluarga tertentu", "Perangkat desa", "Semua golongan Masyarakat"],
+    "correctAnswer": 1,
+    "explanation": "Kepala Desa dilarang membuat keputusan yang menguntungkan diri sendiri, anggota keluarga, atau pihak lain (berkaitan dengan nepotisme)."
+  },
+  {
+    "id": 115,
+    "question": "Dalam pelaksanaan tugasnya, Kepala Desa diwajibkan menjadi:",
+    "options": ["Pengayom semua golongan masyarakat", "Pelaksana kegiatan kampanye", "Anggota partai politik", "Pengelola proyek pribadi"],
+    "correctAnswer": 0,
+    "explanation": "Kepala Desa diwajibkan menjadi pengayom semua golongan masyarakat."
+  },
+  {
+    "id": 116,
+    "question": "Kepala Desa dapat diberhentikan sementara jika:",
+    "options": ["Tidak menyampaikan laporan pertanggungjawaban selama 2 tahun berturut-turut", "Tidak hadir di desa selama 15 hari kerja", "Tidak mematuhi sanksi administratif berupa teguran tertulis", "Tidak memenuhi kuota perangkat desa"],
+    "correctAnswer": 2,
+    "explanation": "Kepala Desa diberhentikan sementara jika tidak mematuhi sanksi administratif (teguran tertulis) atau melanggar larangan yang berat."
+  },
+  {
+    "id": 117,
+    "question": "Dalam menyampaikan laporan kepada masyarakat desa, Kepala Desa wajib melakukannya:",
+    "options": ["Secara lisan di balai desa", "Dalam bentuk tertulis setiap akhir tahun anggaran", "Setiap kali diminta oleh Badan Permusyawaratan Desa", "Dalam bentuk forum diskusi bulanan"],
+    "correctAnswer": 1,
+    "explanation": "Laporan kepada masyarakat wajib disampaikan dalam bentuk tertulis setiap akhir tahun anggaran."
+  },
+  {
+    "id": 118,
+    "question": "Kepala Desa dilarang ikut serta dalam kampanye untuk:",
+    "options": ["Pemilihan kepala desa", "Pemilihan ketua BPD", "Pemilihan umum atau kepala daerah", "Musyawarah desa"],
+    "correctAnswer": 2,
+    "explanation": "Kepala Desa dilarang ikut serta dan/atau terlibat dalam kampanye pemilihan umum dan/atau pemilihan kepala daerah."
+  },
+  {
+    "id": 119,
+    "question": "Jika Kepala Desa meninggalkan tugas tanpa alasan selama 30 hari kerja berturut-turut, sanksi yang dapat diberikan adalah:",
+    "options": ["Pemecatan langsung", "Teguran tertulis", "Teguran lisan diikuti pemberhentian sementara", "Pengurangan tunjangan"],
+    "correctAnswer": 2,
+    "explanation": "Sanksi dimulai dari teguran lisan, tertulis, dan jika tidak diindahkan dapat berujung pada pemberhentian sementara. Namun, larangan meninggalkan tugas 30 hari kerja berturut-turut termasuk pelanggaran berat yang dapat langsung dikenai sanksi berat (termasuk pemberhentian sementara) setelah teguran."
+  },
+  {
+    "id": 120,
+    "question": "Salah satu kewajiban Kepala Desa berdasarkan Pasal 27 UU No. 6 Tahun 2014 adalah:",
+    "options": ["Menyampaikan laporan setiap akhir bulan kepada camat", "Menyampaikan laporan akhir masa jabatan kepada Bupati/Walikota", "Menyebarkan informasi setiap semester kepada masyarakat", "Mengadakan musyawarah desa setiap minggu"],
+    "correctAnswer": 1,
+    "explanation": "Kepala Desa wajib menyampaikan laporan akhir masa jabatan kepada Bupati/Walikota."
+  },
+  {
+    "id": 121,
+    "question": "Dalam Pasal 29, Kepala Desa dilarang melakukan tindakan diskriminatif terhadap:",
+    "options": ["Aparatur negara", "Golongan masyarakat tertentu", "Perangkat desa", "Pegawai desa"],
+    "correctAnswer": 1,
+    "explanation": "Kepala Desa dilarang melakukan tindakan diskriminatif terhadap warga desa atau golongan masyarakat tertentu."
+  },
+  {
+    "id": 122,
+    "question": "Berdasarkan Pasal 28 ayat (2), jika sanksi administratif tidak dilaksanakan, tindakan selanjutnya adalah:",
+    "options": ["Pemecatan langsung", "Pemberhentian sementara", "Penundaan laporan", "Pelimpahan tugas"],
+    "correctAnswer": 1,
+    "explanation": "Jika Kepala Desa tidak melaksanakan sanksi administratif, sanksi selanjutnya adalah pemberhentian sementara."
+  },
+  {
+    "id": 123,
+    "question": "Kepala Desa diwajibkan menyampaikan laporan kepada masyarakat setiap akhir tahun anggaran dengan tujuan:",
+    "options": ["Menjalankan kewajiban hukum", "Meningkatkan transparansi dan akuntabilitas", "Menambah dukungan politik", "Memenuhi permintaan pemerintah daerah"],
+    "correctAnswer": 1,
+    "explanation": "Tujuan utama laporan kepada masyarakat adalah untuk mewujudkan transparansi dan akuntabilitas pemerintahan desa."
+  },
+  {
+    "id": 124,
+    "question": "Kepala Desa tidak boleh menjadi anggota organisasi terlarang karena:",
+    "options": ["Dapat mengganggu stabilitas desa", "Merupakan pelanggaran sumpah jabatan", "Membahayakan masyarakat desa", "Semua jawaban benar"],
+    "correctAnswer": 3,
+    "explanation": "Larangan tersebut meliputi semua aspek yang disebutkan, yang secara keseluruhan melanggar sumpah jabatan dan membahayakan keamanan/stabilitas."
+  },
+  {
+    "id": 125,
+    "question": "Kepala Desa yang melakukan tindakan meresahkan masyarakat dapat dikenai sanksi berupa:",
+    "options": ["Teguran lisan dan/atau tertulis", "Pemecatan langsung", "Pemberhentian tanpa alasan", "Pencabutan hak tunjangan"],
+    "correctAnswer": 0,
+    "explanation": "Sanksi administratif pertama yang dikenakan kepada Kepala Desa yang melanggar kewajiban adalah teguran lisan dan/atau tertulis."
+  }
+]
